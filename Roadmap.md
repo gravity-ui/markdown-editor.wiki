@@ -1,4 +1,4 @@
 ## Modules
 
 ### Storage/context
-* [] Editor Single Context
+* [ ] Editor Single Context
